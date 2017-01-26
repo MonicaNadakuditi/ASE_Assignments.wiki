@@ -13,4 +13,6 @@ Chat application: A user can create an account and add friends using their mobil
    The analytics graphs for the 3 milestones are below:
 https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab1/Documentation/screenshot1.PNG
 
+https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab1/Documentation/screenshot2.PNG
+
 
