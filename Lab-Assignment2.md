@@ -8,3 +8,5 @@ Login Pages
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab2/Documentation/registration1.PNG)
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab2/Documentation/registration2.PNG)
+
+![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab2/Documentation/map1.PNG)
