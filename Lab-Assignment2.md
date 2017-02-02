@@ -27,3 +27,5 @@ Login Pages
 
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab2/Documentation/Document%201.png)
+
+![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab2/Documentation/wireframes3.PNG)
