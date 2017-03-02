@@ -19,7 +19,7 @@ Developed a Cardboard App: 360 Video Viewer with extra features:
 
 
 Task 2:
-Created an innovative app which classifies whether the entered text is entered by male or female.
+Created an innovative app which classifies whether the entered text is entered by male or female.And deployed it in android wear.
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab6/documentation/Screenshot_1488407081.png)
 
