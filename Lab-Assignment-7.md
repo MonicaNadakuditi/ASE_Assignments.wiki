@@ -1,4 +1,15 @@
+-------------------------------------------LAB ASSIGNMENT-7------------------------------------------------
+
+Created a login page and registration page.
+-login page navigates to home page
+-Registration page navigates to login page
+-Home page consists of a mashup of 2 web services- Google maps and Flickr
+-One of them is knowledge service
+-Deployed the project in android using ionic framework
+-3 Unit cases were done for login, registration and get places button in home page
+
 ...........WIREFRAMES.................
+
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab7/documentation/wireframes/login.JPG)
 
