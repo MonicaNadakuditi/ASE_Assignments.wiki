@@ -13,6 +13,8 @@
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab7/documentation/wireframes/register2.JPG)
 
+![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab7/documentation/wireframes/home1.JPG)
+
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab7/documentation/wireframes/maps1.JPG)
 
 ..........WEB OUTPUT.......
