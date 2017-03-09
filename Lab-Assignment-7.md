@@ -23,6 +23,8 @@
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab7/documentation/Output/homee.JPG)
 
+![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab7/documentation/Output/maps%20web%20(1).png)
+
 
 ......MOBILE OUTPUT..........
 
