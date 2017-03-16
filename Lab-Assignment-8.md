@@ -1,9 +1,9 @@
 # LAB ASSIGNMENT 8
 
 Extend the application created in Lab tutorial 7: 
---Use at least one cordova plugin related to your project  
---Use Yslow to analyse the performance of all your htmls 
---Deploy your application to your android device 
+--Used one cordova plugin- Geo Location  
+--Used Yslow to analyse the performance of all my htmls: Login page,registration page, home page, geo-location page 
+--Finally deployed the application in android application 
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab8/documentation/loginfon.png)
 
