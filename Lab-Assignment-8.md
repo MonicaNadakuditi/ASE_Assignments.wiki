@@ -1,6 +1,9 @@
 # LAB ASSIGNMENT 8
 
-### 
+Extend the application created in Lab tutorial 7: 
+--Use at least one cordova plugin related to your project  
+--Use Yslow to analyse the performance of all your htmls 
+--Deploy your application to your android device 
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab8/documentation/loginfon.png)
 
