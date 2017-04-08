@@ -1,3 +1,8 @@
+LAB ASSIGNMENT10
+
+---created a register page with basic details
+---After registering, displaying all the details of users with update and delete option
+
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab10/documentation/register.png)
 
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab10/documentation/userdetailspage.png)
