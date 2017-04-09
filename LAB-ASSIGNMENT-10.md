@@ -54,4 +54,4 @@ DEPLOYEMENT IN AWS
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab10/documentation/10.PNG)
 
 
-Link:  Sample-env.bx8ahveeej.us-west-2.elasticbeanstalk.com 
+Link:  http://sample-env.bx8ahveeej.us-west-2.elasticbeanstalk.com/ 
