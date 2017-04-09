@@ -25,4 +25,3 @@ LAB ASSIGNMENT10
 ![](https://github.com/MonicaNadakuditi/ASE_Assignments/blob/master/Lab10/documentation/AWS.png)
 
 
-Link: http://crudoperations.7imwvftesk.us-west-2.elasticbeanstalk.com/
